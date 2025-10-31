@@ -1,11 +1,9 @@
-<h1>bcash-parse</h1>
-<p>
-    This module is a TypeScript parsing library to retrieve [SLP Token Type 2](https://github.com/badger-cash/slp-specifications/blob/master/slp-token-type-2.md) data from outputs in the [bcash](https://github.com/badger-cash/bcash) node format. It parses token inputs and outputs, differentiates between sent, minted and burned tokens, always provides raw and formatted (decimal corrected) token amounts and parses the mint sig script.
-</p>
+# bcash-parse
+This module is a TypeScript parsing library to retrieve [SLP Token Type 2](https://github.com/badger-cash/slp-specifications/blob/master/slp-token-type-2.md) data from outputs in the [bcash](https://github.com/badger-cash/bcash) node format. It parses token inputs and outputs, differentiates between sent, minted and burned tokens, always provides raw and formatted (decimal corrected) token amounts and parses the mint sig script.
 
-<h2>Code Examples</h2>
+## Code Examples
 
-<h3>Parsing a Token Transaction</h3>
+### Parsing a Token Transaction
 
 ```javascript
 const { parseTx } = require('bcash-parse');
@@ -26,7 +24,7 @@ const tokenId = "4075459e0ac841f234bc73fc4fe46fe5490be4ed98bc8ca3f9b898443a5a381
 })();
 ```
 
-<h3>Parsing Token Transactions by Address</h3>
+### Parsing Token Transactions by Address
 
 ```javascript
 const { parseAddressTxs } = require('bcash-parse');
@@ -48,7 +46,7 @@ const address = "ecash:qqkl3q93pkm4lrctwfh2ua5hzjd2u5jms5k26s23k7";
 })();
 ```
 
-<h3>Calculating eCash and Token Balances</h3>
+### Calculating eCash and Token Balances
 
 ```javascript
 const { getBalances } = require('bcash-parse');
@@ -70,9 +68,9 @@ const address = "ecash:qqkl3q93pkm4lrctwfh2ua5hzjd2u5jms5k26s23k7";
 })();
 ```
 
-<h2>Example Outputs</h2>
+## Example Outputs
 
-<h3>Balances</h3>
+### Balances
 
 ```json
 {
@@ -87,7 +85,7 @@ const address = "ecash:qqkl3q93pkm4lrctwfh2ua5hzjd2u5jms5k26s23k7";
 }
 ```
 
-<h3>Token Transaction</h3>
+### Token Transaction
 
 ```json
 {
